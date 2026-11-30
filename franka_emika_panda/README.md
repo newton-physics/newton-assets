@@ -16,10 +16,6 @@ The URDFs were generated using the script in the repository:
 
 The mesh paths were updated to match the asset folder name.
 
-### USD
-
-The `usd` folder holds the Franka Emika Panda with its hand, collected from the Isaac Sim 5.1 Isaac Lab robot assets (`Isaac/IsaacLab/Robots/FrankaEmika/panda_instanceable.usd` with its `Props` and `Materials` layers). This is the Panda that Isaac Lab's Franka tasks, such as the cabinet task, use. Its materials are MDL `OmniPBR` shaders; their constant diffuse colors are what non-Omniverse renderers display.
-
 ## License
 
 This model is released under the [Apache 2.0 License](LICENSE).
