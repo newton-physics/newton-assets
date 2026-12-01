@@ -16,11 +16,13 @@ pads/4f.newton_sdf.npz)
 Copyright Sharpa Group
 Derived from Sharpa's Wave 1.0 fingertip elastomer CAD. The simplified meshes and the
 signed distance fields are modifications of it.
+Released under the Apache License 2.0 with Sharpa's permission.
 
 Taxel layouts (pads/taxel_layouts.npz)
 Copyright 2025 Sharpa Group
 From the wave_01 maps of https://github.com/sharpa-robotics/sharpa-tactile-sensor-assets.
 Points were converted from millimetres to metres and invalid taxels were dropped.
+Released under the Apache License 2.0 with Sharpa's permission.
 
 Peg and board meshes (objects/peg.usd, objects/board.usd)
 Not covered by the Apache License. Licensed under the Creative Commons Attribution 4.0
