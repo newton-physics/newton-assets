@@ -1,0 +1,31 @@
+Flexiv Rizon 4s with Sharpa Wave Hand Simulation Assets
+
+Arm (usd_structured)
+Copyright 2026 Flexiv Robotics
+Joints, limits, link masses and collision meshes of the Rizon 4s from
+https://github.com/flexivrobotics/flexiv_description, licensed under the Apache License 2.0.
+
+Hand (usd_structured)
+Copyright 2025 Sharpa Group
+Links, joints, limits, mass properties and collision meshes of wave_01/right_sharpa_wave from
+https://github.com/sharpa-robotics/sharpa-urdf-usd-xml, licensed under the Apache License 2.0.
+The palm collider was decomposed into convex parts.
+
+Fingertip pads (pads/thumb_mesh.npz, pads/4f_mesh.npz, pads/thumb.newton_sdf.npz,
+pads/4f.newton_sdf.npz)
+Copyright Sharpa Group
+Derived from Sharpa's Wave 1.0 fingertip elastomer CAD. The simplified meshes and the
+signed distance fields are modifications of it.
+
+Taxel layouts (pads/taxel_layouts.npz)
+Copyright 2025 Sharpa Group
+From the wave_01 maps of https://github.com/sharpa-robotics/sharpa-tactile-sensor-assets.
+Points were converted from millimetres to metres and invalid taxels were dropped.
+
+Peg and board meshes (objects/peg.usd, objects/board.usd)
+Not covered by the Apache License. Licensed under the Creative Commons Attribution 4.0
+International License, https://creativecommons.org/licenses/by/4.0/
+Adapted from the CAD files of "FMB: A Functional Manipulation Benchmark for Generalizable
+Robotic Learning" by Jianlan Luo, Charles Xu, Fangchen Liu, Liam Tan, Zipeng Lin, Jeffrey Wu,
+Pieter Abbeel and Sergey Levine, https://functional-manipulation-benchmark.github.io/
+The CAD models were converted to triangle meshes.
