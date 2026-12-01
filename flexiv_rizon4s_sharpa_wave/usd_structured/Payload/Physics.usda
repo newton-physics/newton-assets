@@ -1,0 +1,1615 @@
+#usda 1.0
+(
+    defaultPrim = "rizon4s_sharpa_wave"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "rizon4s_sharpa_wave" (
+    prepend apiSchemas = ["PhysicsArticulationRootAPI"]
+)
+{
+    def Scope "Physics"
+    {
+        def PhysicsFixedJoint "root_joint"
+        {
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/base_link>
+            point3f physics:localPos0 = (0, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsRevoluteJoint "joint1" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI", "MjcJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 1.0646509
+            float drive:angular:physics:maxForce = 123
+            float drive:angular:physics:stiffness = 5.0440016
+            uniform bool mjc:actuatorgravcomp = 1
+            float newton:armature = 3.17
+            float newton:velocityLimit = 120.00028
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/base_link>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/link1>
+            point3f physics:localPos0 = (0, 0, 0.155)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (-1.6081226e-16, 0, 0, 1)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -165.00038
+            float physics:upperLimit = 165.00038
+        }
+
+        def PhysicsRevoluteJoint "joint2" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI", "MjcJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 2.4958208
+            float drive:angular:physics:maxForce = 123
+            float drive:angular:physics:stiffness = 11.746066
+            uniform bool mjc:actuatorgravcomp = 1
+            float newton:armature = 3.17
+            float newton:velocityLimit = 120.00028
+            uniform token physics:axis = "Y"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/link1>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/link2>
+            point3f physics:localPos0 = (0, 0.03, 0.21)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -135.00032
+            float physics:upperLimit = 135.00032
+        }
+
+        def PhysicsRevoluteJoint "joint3" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI", "MjcJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.62831855
+            float drive:angular:physics:maxForce = 64
+            float drive:angular:physics:stiffness = 3.9095376
+            uniform bool mjc:actuatorgravcomp = 1
+            float newton:armature = 1.38
+            float newton:velocityLimit = 140.00224
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/link2>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/link3>
+            point3f physics:localPos0 = (0, 0.035, 0.205)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -174.9985
+            float physics:upperLimit = 174.9985
+        }
+
+        def PhysicsRevoluteJoint "joint4" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI", "MjcJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 1.0297443
+            float drive:angular:physics:maxForce = 64
+            float drive:angular:physics:stiffness = 6.510078
+            uniform bool mjc:actuatorgravcomp = 1
+            float newton:armature = 1.38
+            float newton:velocityLimit = 140.00224
+            uniform token physics:axis = "Y"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/link3>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/link4>
+            point3f physics:localPos0 = (-0.02, -0.03, 0.19)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (-1.6081226e-16, 0, 0, -1)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -112.00179
+            float physics:upperLimit = 159.00151
+        }
+
+        def PhysicsRevoluteJoint "joint5" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI", "MjcJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.2268928
+            float drive:angular:physics:maxForce = 39
+            float drive:angular:physics:stiffness = 4.1364303
+            uniform bool mjc:actuatorgravcomp = 1
+            float newton:armature = 0.13
+            float newton:velocityLimit = 279.99875
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/link4>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/link5>
+            point3f physics:localPos0 = (-0.02, 0.025, 0.195)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (-3.8285688e-16, 0, 0, 1)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -174.9985
+            float physics:upperLimit = 174.9985
+        }
+
+        def PhysicsRevoluteJoint "joint6" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI", "MjcJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.20943952
+            float drive:angular:physics:maxForce = 39
+            float drive:angular:physics:stiffness = 4.049164
+            uniform bool mjc:actuatorgravcomp = 1
+            float newton:armature = 0.13
+            float newton:velocityLimit = 279.99875
+            uniform token physics:axis = "Y"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/link5>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/link6>
+            point3f physics:localPos0 = (0, 0.03, 0.19)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -84.99829
+            float physics:upperLimit = 264.99872
+        }
+
+        def PhysicsRevoluteJoint "joint7" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI", "MjcJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.17278759
+            float drive:angular:physics:maxForce = 39
+            float drive:angular:physics:stiffness = 3.2463124
+            uniform bool mjc:actuatorgravcomp = 1
+            float newton:armature = 0.13
+            float newton:velocityLimit = 279.99875
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/link6>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/link7>
+            point3f physics:localPos0 = (-0.015, 0.073, 0.11)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 7.0413644e-17, -0.70710677, 1.1213619e-16)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -174.9985
+            float physics:upperLimit = 174.9985
+        }
+
+        def PhysicsFixedJoint "link7_to_flange"
+        {
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/link7>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/flange>
+            point3f physics:localPos0 = (0, -2.7755576e-17, 0.124)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1.3130997e-16, -1.110223e-16, -2.9502297e-17, -1)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "right_hand_wrist_fix_joint"
+        {
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_hand_wrist>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_hand_C_MC>
+            point3f physics:localPos0 = (-1.110223e-16, -1.110223e-16, 0.029)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsRevoluteJoint "right_thumb_CMC_FE" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.004685083
+            float drive:angular:physics:maxForce = 3.3
+            float drive:angular:physics:stiffness = 0.121300384
+            float newton:armature = 0.0032
+            float newton:friction = 0.132
+            float newton:velocityLimit = 678.426
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_hand_C_MC>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_thumb_CMC_VL>
+            point3f physics:localPos0 = (0.01, 0.026, 0.0214)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.0000025973434, -0.70710546, -0.7071081, 0.000002597353)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -9.998114
+            float physics:upperLimit = 110.00217
+        }
+
+        def PhysicsRevoluteJoint "right_thumb_CMC_AA" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0064567183
+            float drive:angular:physics:maxForce = 3.3
+            float drive:angular:physics:stiffness = 0.23038346
+            float newton:armature = 0.0032
+            float newton:friction = 0.132
+            float newton:velocityLimit = 678.426
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_thumb_CMC_VL>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_thumb_MC>
+            point3f physics:localPos0 = (-1.110223e-16, -0.005, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.65328, -0.65328246, 0.27059814, 0.27059916)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -20.001957
+            float physics:upperLimit = 20.001957
+        }
+
+        def PhysicsRevoluteJoint "right_thumb_MCP_FE" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0035283875
+            float drive:angular:physics:maxForce = 1.864
+            float drive:angular:physics:stiffness = 0.08307767
+            float newton:armature = 0.00265
+            float newton:friction = 0.07456
+            float newton:velocityLimit = 921.1402
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_thumb_MC>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_thumb_MCP_VL>
+            point3f physics:localPos0 = (0.065, -0.006, 0.010392)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.9659257, 0.25881955, -1.3877788e-17, -6.938894e-17)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -30.00007
+            float physics:upperLimit = 80.0021
+        }
+
+        def PhysicsRevoluteJoint "right_thumb_MCP_AA" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0041610394
+            float drive:angular:physics:maxForce = 1.864
+            float drive:angular:physics:stiffness = 0.115540795
+            float newton:armature = 0.00265
+            float newton:friction = 0.07456
+            float newton:velocityLimit = 921.1402
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_thumb_MCP_VL>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_thumb_PP>
+            point3f physics:localPos0 = (5.551115e-17, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710546, -0.7071081, 8.326673e-17, -1.110223e-16)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -20.001957
+            float physics:upperLimit = 20.001957
+        }
+
+        def PhysicsRevoluteJoint "right_thumb_IP" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.00073004013
+            float drive:angular:physics:maxForce = 0.638
+            float drive:angular:physics:stiffness = 0.015707964
+            float newton:armature = 0.0006
+            float newton:friction = 0.01276
+            float newton:velocityLimit = 665.6805
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_thumb_PP>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_thumb_DP>
+            point3f physics:localPos0 = (0.039, 0, -2.220446e-16)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710546, 0.7071081, -2.220446e-16, 1.6653345e-16)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 99.99832
+        }
+
+        def PhysicsFixedJoint "right_thumb_elastomer_fix_joint"
+        {
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_thumb_DP>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_thumb_elastomer>
+            point3f physics:localPos0 = (0, -2.220446e-16, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (-0.49999815, -0.5, 0.5, -0.50000185)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "right_thumb_fingertip_fix_joint"
+        {
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_thumb_elastomer>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_thumb_fingertip>
+            point3f physics:localPos0 = (0, -0.027611, 2.220446e-16)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (-0.49999815, -0.5, -0.5, 0.50000185)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsRevoluteJoint "right_index_MCP_FE" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0035283875
+            float drive:angular:physics:maxForce = 1.864
+            float drive:angular:physics:stiffness = 0.08307767
+            float newton:armature = 0.00265
+            float newton:friction = 0.07456
+            float newton:velocityLimit = 921.1402
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_hand_C_MC>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_index_MCP_VL>
+            point3f physics:localPos0 = (0.001, 0.0303, 0.0959)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.49999815, -0.50000185, -0.5, -0.5)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -10
+            float physics:upperLimit = 90.00021
+        }
+
+        def PhysicsRevoluteJoint "right_index_MCP_AA" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0041610394
+            float drive:angular:physics:maxForce = 1.864
+            float drive:angular:physics:stiffness = 0.115540795
+            float newton:armature = 0.00265
+            float newton:friction = 0.07456
+            float newton:velocityLimit = 921.1402
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_index_MCP_VL>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_index_PP>
+            point3f physics:localPos0 = (5.551115e-17, 1.110223e-16, 1.110223e-16)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710546, -0.7071081, 3.8514906e-17, 1.3187138e-17)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -20.001957
+            float physics:upperLimit = 20.001957
+        }
+
+        def PhysicsRevoluteJoint "right_index_PIP" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.00073004013
+            float drive:angular:physics:maxForce = 0.638
+            float drive:angular:physics:stiffness = 0.015707964
+            float newton:armature = 0.0006
+            float newton:friction = 0.01276
+            float newton:velocityLimit = 665.6805
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_index_PP>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_index_MP>
+            point3f physics:localPos0 = (0.047, -2.220446e-16, -1.110223e-16)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710546, 0.7071081, 2.3953033e-18, 3.1272456e-18)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 99.99832
+        }
+
+        def PhysicsRevoluteJoint "right_index_DIP" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0006107954
+            float drive:angular:physics:maxForce = 0.189369
+            float drive:angular:physics:stiffness = 0.015707964
+            float newton:armature = 0.00042
+            float newton:friction = 0.00378738
+            float newton:velocityLimit = 840.29694
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_index_MP>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_index_DP>
+            point3f physics:localPos0 = (0.0315, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 80.0021
+        }
+
+        def PhysicsFixedJoint "right_index_elastomer_fix_joint"
+        {
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_index_DP>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_index_elastomer>
+            point3f physics:localPos0 = (0, 1.110223e-16, -1.110223e-16)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (-0.49999815, -0.5, 0.5, -0.50000185)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "right_index_fingertip_fix_joint"
+        {
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_index_elastomer>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_index_fingertip>
+            point3f physics:localPos0 = (0, -0.026009, -1.110223e-16)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (-0.49999815, -0.5, -0.5, 0.50000185)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsRevoluteJoint "right_middle_MCP_FE" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0035283875
+            float drive:angular:physics:maxForce = 1.864
+            float drive:angular:physics:stiffness = 0.08307767
+            float newton:armature = 0.00265
+            float newton:friction = 0.07456
+            float newton:velocityLimit = 921.1402
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_hand_C_MC>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_middle_MCP_VL>
+            point3f physics:localPos0 = (1.110223e-16, 0.01, 0.0989)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.49999815, -0.50000185, -0.5, -0.5)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -10
+            float physics:upperLimit = 90.00021
+        }
+
+        def PhysicsRevoluteJoint "right_middle_MCP_AA" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0041610394
+            float drive:angular:physics:maxForce = 1.864
+            float drive:angular:physics:stiffness = 0.115540795
+            float newton:armature = 0.00265
+            float newton:friction = 0.07456
+            float newton:velocityLimit = 921.1402
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_middle_MCP_VL>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_middle_PP>
+            point3f physics:localPos0 = (0, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710546, -0.7071081, 3.8514906e-17, 1.3187138e-17)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -20.001957
+            float physics:upperLimit = 20.001957
+        }
+
+        def PhysicsRevoluteJoint "right_middle_PIP" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.00073004013
+            float drive:angular:physics:maxForce = 0.638
+            float drive:angular:physics:stiffness = 0.015707964
+            float newton:armature = 0.0006
+            float newton:friction = 0.01276
+            float newton:velocityLimit = 665.6805
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_middle_PP>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_middle_MP>
+            point3f physics:localPos0 = (0.047, -2.220446e-16, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710546, 0.7071081, 2.3953033e-18, 3.1272456e-18)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 99.99832
+        }
+
+        def PhysicsRevoluteJoint "right_middle_DIP" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0006107954
+            float drive:angular:physics:maxForce = 0.189369
+            float drive:angular:physics:stiffness = 0.015707964
+            float newton:armature = 0.00042
+            float newton:friction = 0.00378738
+            float newton:velocityLimit = 840.29694
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_middle_MP>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_middle_DP>
+            point3f physics:localPos0 = (0.0315, 0, -1.110223e-16)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 80.0021
+        }
+
+        def PhysicsFixedJoint "right_middle_elastomer_fix_joint"
+        {
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_middle_DP>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_middle_elastomer>
+            point3f physics:localPos0 = (-5.551115e-17, 0, -1.110223e-16)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (-0.5, -0.5, 0.5, -0.5)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "right_middle_fingertip_fix_joint"
+        {
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_middle_elastomer>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_middle_fingertip>
+            point3f physics:localPos0 = (-1.110223e-16, -0.026009258, -1.110223e-16)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (-0.5, -0.5, -0.5, 0.5)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsRevoluteJoint "right_ring_MCP_FE" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0035283875
+            float drive:angular:physics:maxForce = 1.864
+            float drive:angular:physics:stiffness = 0.08307767
+            float newton:armature = 0.00265
+            float newton:friction = 0.07456
+            float newton:velocityLimit = 921.1402
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_hand_C_MC>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_ring_MCP_VL>
+            point3f physics:localPos0 = (0.0015, -0.0103, 0.0929)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.49999815, -0.50000185, -0.5, -0.5)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -10
+            float physics:upperLimit = 90.00021
+        }
+
+        def PhysicsRevoluteJoint "right_ring_MCP_AA" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0041610394
+            float drive:angular:physics:maxForce = 1.864
+            float drive:angular:physics:stiffness = 0.115540795
+            float newton:armature = 0.00265
+            float newton:friction = 0.07456
+            float newton:velocityLimit = 921.1402
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_ring_MCP_VL>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_ring_PP>
+            point3f physics:localPos0 = (0, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710546, -0.7071081, 3.8514906e-17, 1.3187138e-17)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -20.001957
+            float physics:upperLimit = 20.001957
+        }
+
+        def PhysicsRevoluteJoint "right_ring_PIP" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.00073004013
+            float drive:angular:physics:maxForce = 0.638
+            float drive:angular:physics:stiffness = 0.015707964
+            float newton:armature = 0.0006
+            float newton:friction = 0.01276
+            float newton:velocityLimit = 665.6805
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_ring_PP>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_ring_MP>
+            point3f physics:localPos0 = (0.047, -1.110223e-16, -1.110223e-16)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710546, 0.7071081, 2.3953033e-18, 3.1272456e-18)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 99.99832
+        }
+
+        def PhysicsRevoluteJoint "right_ring_DIP" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0006107954
+            float drive:angular:physics:maxForce = 0.189369
+            float drive:angular:physics:stiffness = 0.015707964
+            float newton:armature = 0.00042
+            float newton:friction = 0.00378738
+            float newton:velocityLimit = 840.29694
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_ring_MP>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_ring_DP>
+            point3f physics:localPos0 = (0.0315, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 80.0021
+        }
+
+        def PhysicsFixedJoint "right_ring_elastomer_fix_joint"
+        {
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_ring_DP>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_ring_elastomer>
+            point3f physics:localPos0 = (0, 1.110223e-16, -1.110223e-16)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (-0.49999815, -0.5, 0.5, -0.50000185)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "right_ring_fingertip_fix_joint"
+        {
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_ring_elastomer>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_ring_fingertip>
+            point3f physics:localPos0 = (-1.110223e-16, -0.026009258, -1.110223e-16)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (-0.5, -0.5, -0.5, 0.5)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsRevoluteJoint "right_pinky_CMC" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.00040427793
+            float drive:angular:physics:maxForce = 0.5285
+            float drive:angular:physics:stiffness = 0.024085544
+            float newton:armature = 0.00012
+            float newton:friction = 0.012
+            float newton:velocityLimit = 2009.6014
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_hand_C_MC>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_pinky_MC>
+            point3f physics:localPos0 = (0.01136, -0.0263, 0.0869)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.0000036732051, 1.110223e-16, -5.551115e-17, -1)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 15.000035
+        }
+
+        def PhysicsRevoluteJoint "right_pinky_MCP_FE" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0035283875
+            float drive:angular:physics:maxForce = 1.864
+            float drive:angular:physics:stiffness = 0.08307767
+            float newton:armature = 0.00265
+            float newton:friction = 0.07456
+            float newton:velocityLimit = 921.1402
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_pinky_MC>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_pinky_MCP_VL>
+            point3f physics:localPos0 = (0.00836, 0.0048, -5.551115e-17)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.49999815, 0.5, -0.5, 0.50000185)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -10
+            float physics:upperLimit = 90.00021
+        }
+
+        def PhysicsRevoluteJoint "right_pinky_MCP_AA" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0041610394
+            float drive:angular:physics:maxForce = 1.864
+            float drive:angular:physics:stiffness = 0.115540795
+            float newton:armature = 0.00265
+            float newton:friction = 0.07456
+            float newton:velocityLimit = 921.1402
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_pinky_MCP_VL>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_pinky_PP>
+            point3f physics:localPos0 = (0, -1.110223e-16, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710546, -0.7071081, 1.23321644e-17, 4.3570316e-18)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -20.001957
+            float physics:upperLimit = 20.001957
+        }
+
+        def PhysicsRevoluteJoint "right_pinky_PIP" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.00073004013
+            float drive:angular:physics:maxForce = 0.638
+            float drive:angular:physics:stiffness = 0.015707964
+            float newton:armature = 0.0006
+            float newton:friction = 0.01276
+            float newton:velocityLimit = 665.6805
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_pinky_PP>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_pinky_MP>
+            point3f physics:localPos0 = (0.047, 0, 2.220446e-16)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710546, 0.7071081, -7.64839e-18, -1.4316974e-18)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 99.99832
+        }
+
+        def PhysicsRevoluteJoint "right_pinky_DIP" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0006107954
+            float drive:angular:physics:maxForce = 0.189369
+            float drive:angular:physics:stiffness = 0.015707964
+            float newton:armature = 0.00042
+            float newton:friction = 0.00378738
+            float newton:velocityLimit = 840.29694
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_pinky_MP>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_pinky_DP>
+            point3f physics:localPos0 = (0.0315, 2.220446e-16, -2.220446e-16)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 80.0021
+        }
+
+        def PhysicsFixedJoint "right_pinky_elastomer_fix_joint"
+        {
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_pinky_DP>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_pinky_elastomer>
+            point3f physics:localPos0 = (0, 1.110223e-16, -1.110223e-16)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (-0.49999815, -0.5, 0.5, -0.50000185)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "right_pinky_fingertip_fix_joint"
+        {
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/right_pinky_elastomer>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_pinky_fingertip>
+            point3f physics:localPos0 = (0, -0.026009, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (-0.49999815, -0.5, -0.5, 0.50000185)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "flange_to_adapter"
+        {
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/flange>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/adapter_link>
+            point3f physics:localPos0 = (0, 2.7755576e-17, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.38268343, -5.551115e-17, -2.9379847e-17, 0.92387956)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "adapter_to_hand"
+        {
+            rel physics:body0 = </rizon4s_sharpa_wave/Geometry/adapter_link>
+            rel physics:body1 = </rizon4s_sharpa_wave/Geometry/right_hand_wrist>
+            point3f physics:localPos0 = (-1.110223e-16, 0, 0.007)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, 1.110223e-16, -6.938894e-17, 0.70710677)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+    }
+
+    over "Geometry"
+    {
+        over "base_link" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0, -0, 0.09)
+            float3 physics:diagonalInertia = (0.01, 0.02, 0.02)
+            float physics:mass = 3.8
+            quatf physics:principalAxes = (0.70710677, 0, 0.70710677, 0)
+
+            over "convex_mesh_7" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "link1" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0, 0, 0.15)
+            float3 physics:diagonalInertia = (0.01, 0.03, 0.03)
+            float physics:mass = 3.6
+            quatf physics:principalAxes = (0.70710677, 0, 0.70710677, 0)
+
+            over "convex_mesh_6" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "link2" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (-0, 0.04, 0.1)
+            float3 physics:diagonalInertia = (0.005, 0.02, 0.02)
+            float physics:mass = 2.7
+            quatf physics:principalAxes = (0.70710677, 0, 0.70710677, 0)
+
+            over "convex_mesh_5" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "link3" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (-0.01, -0, 0.14)
+            float3 physics:diagonalInertia = (0.005, 0.01, 0.01)
+            float physics:mass = 2.4
+            quatf physics:principalAxes = (0.70710677, 0, 0.70710677, 0)
+
+            over "convex_mesh_4" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "link4" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (-0.01, 0.03, 0.1)
+            float3 physics:diagonalInertia = (0.005, 0.02, 0.02)
+            float physics:mass = 2.4
+            quatf physics:principalAxes = (0.70710677, 0, 0.70710677, 0)
+
+            over "convex_mesh_3" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "link5" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0, 0, 0.14)
+            float3 physics:diagonalInertia = (0.005, 0.01, 0.01)
+            float physics:mass = 2.3
+            quatf physics:principalAxes = (0.70710677, 0, 0.70710677, 0)
+
+            over "convex_mesh_2" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "link6" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.02, 0.06, 0.07)
+            float3 physics:diagonalInertia = (0.005, 0.01, 0.01)
+            float physics:mass = 2.2
+            quatf physics:principalAxes = (0.70710677, 0, 0.70710677, 0)
+
+            over "convex_mesh_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "link7" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "PhysicsFilteredPairsAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0, 0, 0.05)
+            float3 physics:diagonalInertia = (0.003, 0.003, 0.003)
+            rel physics:filteredPairs = </rizon4s_sharpa_wave/Geometry/adapter_link>
+            float physics:mass = 1.4
+            quatf physics:principalAxes = (1, 0, 0, 0)
+
+            over "convex_mesh" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "flange" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (0.00001, 0.00001, 0.00001)
+            float physics:mass = 0.01
+            quatf physics:principalAxes = (1, 0, 0, 0)
+        }
+
+        over "adapter_link" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.016069, 0.002981, 0.00601)
+            float3 physics:diagonalInertia = (0.000009825221, 0.000034967474, 0.000042897304)
+            float physics:mass = 0.0494
+            quatf physics:principalAxes = (0.9980115, 0.011977344, -0.019463569, 0.058743)
+
+            over "adapter_plate" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_hand_wrist" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (-0.00234, 0.00022, 0.015)
+            float3 physics:diagonalInertia = (0.000011299937, 0.000012499296, 0.000016400769)
+            float physics:mass = 0.0505
+            quatf physics:principalAxes = (0.005589805, 0.7092105, -0.7049621, -0.00420512)
+
+            over "wrist_collision" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_hand_C_MC" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (-0.00216, 0.00536, 0.04011)
+            float3 physics:diagonalInertia = (0.00027313974, 0.0006742572, 0.00081496406)
+            float physics:mass = 0.6506
+            quatf physics:principalAxes = (-0.5367068, -0.45121056, -0.4434587, 0.55830026)
+
+            over "palm_coacd"
+            {
+                over "part_00" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+
+                over "part_01" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+
+                over "part_02" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+
+                over "part_03" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+
+                over "part_04" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+
+                over "part_05" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+
+                over "part_06" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+
+                over "part_07" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+
+                over "part_08" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+
+                over "part_09" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+
+                over "part_10" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+
+                over "part_11" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+
+                over "part_12" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+
+                over "part_13" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+
+                over "part_14" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+            }
+        }
+
+        over "right_thumb_CMC_VL" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (-0.00065, 0.0002, 0)
+            float3 physics:diagonalInertia = (1.3433865e-7, 2.1266135e-7, 2.6e-7)
+            float physics:mass = 0.0025
+            quatf physics:principalAxes = (0.61483485, 0, 0, 0.7886559)
+        }
+
+        over "right_thumb_MC" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.03643, -0.01024, 0.00517)
+            float3 physics:diagonalInertia = (0.000019210094, 0.000042906602, 0.000046915306)
+            float physics:mass = 0.13587
+            quatf physics:principalAxes = (-0.21617709, 0.9763071, -0.002265045, -0.009319013)
+
+            over "right_thumb_MC_collision" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_thumb_MCP_VL" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (-1.29e-9, -1.1e-10, 0)
+            float3 physics:diagonalInertia = (3.7900683e-8, 6.409932e-8, 7.9e-8)
+            float physics:mass = 0.00008
+            quatf physics:principalAxes = (0.7285501, 0, 0, 0.68499255)
+        }
+
+        over "right_thumb_PP" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.021256, -0.00095, -0.00092)
+            float3 physics:diagonalInertia = (0.0000012214846, 0.0000059120716, 0.0000060834436)
+            float physics:mass = 0.03078
+            quatf physics:principalAxes = (0.7539323, -0.65563685, -0.030402929, 0.02832069)
+
+            over "right_thumb_PP_collision" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_thumb_DP" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.00832, -0.0018, -0.00101)
+            float3 physics:diagonalInertia = (2.9423614e-7, 0.000001034229, 0.0000010829949)
+            float physics:mass = 0.00788
+            quatf physics:principalAxes = (-0.31716242, 0.9449128, 0.049723566, -0.063838646)
+
+            over "DP_HB1_TH" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_thumb_elastomer" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (1e-9, 1e-9, 1e-9)
+            float physics:mass = 0.0001
+            quatf physics:principalAxes = (1, 0, 0, 0)
+
+            over "elastomer_HB1_TH" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_thumb_fingertip" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (1e-9, 1e-9, 1e-9)
+            float physics:mass = 0.000001
+            quatf physics:principalAxes = (1, 0, 0, 0)
+        }
+
+        over "right_index_MCP_VL" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (-0.0092, 0.0013, 0)
+            float3 physics:diagonalInertia = (1.09965e-7, 1.77435e-7, 2.23e-7)
+            float physics:mass = 0.00221
+            quatf physics:principalAxes = (0.7349472, 0, 0, 0.6781243)
+
+            over "MCP_VL" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_index_PP" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.027, 0.00055, 0.00068)
+            float3 physics:diagonalInertia = (0.0000021542483, 0.000011046679, 0.000011406073)
+            float physics:mass = 0.04741
+            quatf physics:principalAxes = (-0.69586325, 0.7179137, -0.01805047, 0.0069620907)
+
+            over "right_PP" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_index_MP" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.01212, -0.00116, 0.00058)
+            float3 physics:diagonalInertia = (5.688782e-7, 0.000001922896, 0.0000020068258)
+            float physics:mass = 0.01824
+            quatf physics:principalAxes = (-0.032221496, 0.99877256, 0.005454267, -0.03722033)
+
+            over "right_MP" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_index_DP" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.01276, -0.00263, -0.00011)
+            float3 physics:diagonalInertia = (1.3406957e-7, 2.934867e-7, 2.9849375e-7)
+            float physics:mass = 0.00455
+            quatf physics:principalAxes = (-0.094346136, 0.9953634, 0.0028014313, -0.018511167)
+
+            over "DP_HB1_4F" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_index_elastomer" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (1e-9, 1e-9, 1e-9)
+            float physics:mass = 0.0001
+            quatf physics:principalAxes = (1, 0, 0, 0)
+
+            over "elastomer_HB1_4F" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_index_fingertip" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (1e-9, 1e-9, 1e-9)
+            float physics:mass = 0.000001
+            quatf physics:principalAxes = (1, 0, 0, 0)
+        }
+
+        over "right_middle_MCP_VL" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (-0.0092, 0.0013, 0)
+            float3 physics:diagonalInertia = (1.09965e-7, 1.77435e-7, 2.23e-7)
+            float physics:mass = 0.00221
+            quatf physics:principalAxes = (0.7349472, 0, 0, 0.6781243)
+
+            over "MCP_VL" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_middle_PP" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.027, 0.00055, 0.00068)
+            float3 physics:diagonalInertia = (0.0000021542483, 0.000011046679, 0.000011406073)
+            float physics:mass = 0.04741
+            quatf physics:principalAxes = (-0.69586325, 0.7179137, -0.01805047, 0.0069620907)
+
+            over "right_PP" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_middle_MP" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.01212, -0.00116, 0.00058)
+            float3 physics:diagonalInertia = (5.688782e-7, 0.000001922896, 0.0000020068258)
+            float physics:mass = 0.01824
+            quatf physics:principalAxes = (-0.032221496, 0.99877256, 0.005454267, -0.03722033)
+
+            over "right_MP" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_middle_DP" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.01276, -0.00263, -0.00011)
+            float3 physics:diagonalInertia = (1.3406957e-7, 2.934867e-7, 2.9849375e-7)
+            float physics:mass = 0.00455
+            quatf physics:principalAxes = (-0.094346136, 0.9953634, 0.0028014313, -0.018511167)
+
+            over "DP_HB1_4F" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_middle_elastomer" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (1e-9, 1e-9, 1e-9)
+            float physics:mass = 0.0001
+            quatf physics:principalAxes = (1, 0, 0, 0)
+
+            over "elastomer_HB1_4F" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_middle_fingertip" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (1e-9, 1e-9, 1e-9)
+            float physics:mass = 0.000001
+            quatf physics:principalAxes = (1, 0, 0, 0)
+        }
+
+        over "right_ring_MCP_VL" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (-0.0092, 0.0013, 0)
+            float3 physics:diagonalInertia = (1.09965e-7, 1.77435e-7, 2.23e-7)
+            float physics:mass = 0.00221
+            quatf physics:principalAxes = (0.7349472, 0, 0, 0.6781243)
+
+            over "MCP_VL" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_ring_PP" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.027, 0.00055, 0.00068)
+            float3 physics:diagonalInertia = (0.0000021542483, 0.000011046679, 0.000011406073)
+            float physics:mass = 0.04741
+            quatf physics:principalAxes = (-0.69586325, 0.7179137, -0.01805047, 0.0069620907)
+
+            over "right_PP" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_ring_MP" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.01212, -0.00116, 0.00058)
+            float3 physics:diagonalInertia = (5.688782e-7, 0.000001922896, 0.0000020068258)
+            float physics:mass = 0.01824
+            quatf physics:principalAxes = (-0.032221496, 0.99877256, 0.005454267, -0.03722033)
+
+            over "right_MP" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_ring_DP" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.01276, -0.00263, -0.00011)
+            float3 physics:diagonalInertia = (1.3406957e-7, 2.934867e-7, 2.9849375e-7)
+            float physics:mass = 0.00455
+            quatf physics:principalAxes = (-0.094346136, 0.9953634, 0.0028014313, -0.018511167)
+
+            over "DP_HB1_4F" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_ring_elastomer" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (1e-9, 1e-9, 1e-9)
+            float physics:mass = 0.0001
+            quatf physics:principalAxes = (1, 0, 0, 0)
+
+            over "elastomer_HB1_4F" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_ring_fingertip" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (1e-9, 1e-9, 1e-9)
+            float physics:mass = 0.000001
+            quatf physics:principalAxes = (1, 0, 0, 0)
+        }
+
+        over "right_pinky_MC" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.0107985, 0.00598801, -0.0335125)
+            float3 physics:diagonalInertia = (0.000016987591, 0.00003725695, 0.00004477646)
+            float physics:mass = 0.12541
+            quatf physics:principalAxes = (-0.4991586, 0.48093936, 0.50033575, 0.5188469)
+
+            over "right_pinky_MC_collision" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_pinky_MCP_VL" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (-0.0092, 0.0013, 0)
+            float3 physics:diagonalInertia = (1.09965e-7, 1.77435e-7, 2.23e-7)
+            float physics:mass = 0.00221
+            quatf physics:principalAxes = (0.7349472, 0, 0, 0.6781243)
+
+            over "MCP_VL" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_pinky_PP" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.027, 0.00055, 0.00068)
+            float3 physics:diagonalInertia = (0.0000021542483, 0.000011046679, 0.000011406073)
+            float physics:mass = 0.04741
+            quatf physics:principalAxes = (-0.69586325, 0.7179137, -0.01805047, 0.0069620907)
+
+            over "right_PP" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_pinky_MP" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.01212, -0.00116, 0.00058)
+            float3 physics:diagonalInertia = (5.688782e-7, 0.000001922896, 0.0000020068258)
+            float physics:mass = 0.01824
+            quatf physics:principalAxes = (-0.032221496, 0.99877256, 0.005454267, -0.03722033)
+
+            over "right_MP" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_pinky_DP" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0.01276, -0.00263, -0.00011)
+            float3 physics:diagonalInertia = (1.3406957e-7, 2.934867e-7, 2.9849375e-7)
+            float physics:mass = 0.00455
+            quatf physics:principalAxes = (-0.094346136, 0.9953634, 0.0028014313, -0.018511167)
+
+            over "DP_HB1_4F" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_pinky_elastomer" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (1e-9, 1e-9, 1e-9)
+            float physics:mass = 0.0001
+            quatf physics:principalAxes = (1, 0, 0, 0)
+
+            over "elastomer_HB1_4F" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "convexHull"
+            }
+        }
+
+        over "right_pinky_fingertip" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            float mjc:gravcomp = 1
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (1e-9, 1e-9, 1e-9)
+            float physics:mass = 0.000001
+            quatf physics:principalAxes = (1, 0, 0, 0)
+        }
+    }
+}
+

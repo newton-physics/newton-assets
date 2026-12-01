@@ -1,0 +1,1100 @@
+#usda 1.0
+(
+    defaultPrim = "rizon4s_sharpa_wave"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "rizon4s_sharpa_wave"
+{
+    def Scope "Geometry"
+    {
+        def Xform "base_link"
+        {
+            quatf xformOp:orient = (1, 0, 0, 0)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "convex_mesh_7" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/base_link_convex_mesh_7>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/base_link_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "link1"
+        {
+            quatf xformOp:orient = (-1.6081226e-16, 0, 0, 1)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0, 0, 0.155)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "convex_mesh_6" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/link1_convex_mesh_6>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/link1_visuals_mesh_0>
+                )
+                {
+                }
+
+                def Mesh "mesh_1" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/link1_visuals_mesh_1>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "link2"
+        {
+            quatf xformOp:orient = (-1.6081226e-16, 0, 0, 1)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (9.648735898059817e-18, -0.03, 0.365)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "convex_mesh_5" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/link2_convex_mesh_5>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/link2_visuals_mesh_0>
+                )
+                {
+                }
+
+                def Mesh "mesh_1" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/link2_visuals_mesh_1>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "link3"
+        {
+            quatf xformOp:orient = (-1.6081226e-16, 0, 0, 1)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (2.0905594445796274e-17, -0.065, 0.57)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "convex_mesh_4" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/link3_convex_mesh_4>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/link3_visuals_mesh_0>
+                )
+                {
+                }
+
+                def Mesh "mesh_1" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/link3_visuals_mesh_1>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "link4"
+        {
+            quatf xformOp:orient = (1, 0, 0, 0)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.02000000000000001, -0.034999999999999996, 0.76)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "convex_mesh_3" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/link4_convex_mesh_3>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/link4_visuals_mesh_0>
+                )
+                {
+                }
+
+                def Mesh "mesh_1" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/link4_visuals_mesh_1>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "link5"
+        {
+            quatf xformOp:orient = (-3.8285688e-16, 0, 0, 1)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (-6.938893903907228e-18, -0.010000000000000009, 0.9550000000000001)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "convex_mesh_2" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/link5_convex_mesh_2>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/link5_visuals_mesh_0>
+                )
+                {
+                }
+
+                def Mesh "mesh_1" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/link5_visuals_mesh_1>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "link6"
+        {
+            quatf xformOp:orient = (-3.8285688e-16, 0, 0, 1)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (2.2007313790272226e-17, -0.04000000000000001, 1.145)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "convex_mesh_1" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/link6_convex_mesh_1>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/link6_visuals_mesh_0>
+                )
+                {
+                }
+
+                def Mesh "mesh_1" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/link6_visuals_mesh_1>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "link7"
+        {
+            quatf xformOp:orient = (-3.8285688e-16, 0.70710677, 3.4113434e-16, 0.70710677)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.015000000000000093, -0.11299999999999999, 1.2550000000000001)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "convex_mesh" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/link7_convex_mesh>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/link7_visuals_mesh_0>
+                )
+                {
+                }
+
+                def Mesh "mesh_1" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/link7_visuals_mesh_1>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "flange"
+        {
+            quatf xformOp:orient = (0.70710677, -2.274229e-16, 0.70710677, 4.548458e-16)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.139, -0.11299999999999986, 1.254999995755661)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Xform "adapter_link"
+        {
+            quatf xformOp:orient = (0.27059805, 0.6532815, 0.27059805, 0.65328145)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.139, -0.11299999999999986, 1.254999995755661)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "adapter_plate" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/adapter_link_adapter_plate>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/adapter_link_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_hand_wrist"
+        {
+            quatf xformOp:orient = (-0.27059805, 0.6532815, -0.27059808, 0.65328145)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.14600000000000002, -0.11299999999999986, 1.2549999955160611)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "wrist_collision" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_wrist_wrist_collision>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+        }
+
+        def Xform "right_hand_C_MC"
+        {
+            quatf xformOp:orient = (-0.27059805, 0.6532815, -0.27059808, 0.65328145)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.175, -0.11299999999999984, 1.2549999945234334)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Scope "palm_coacd"
+            {
+                def Mesh "part_00" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_C_MC_palm_coacd_part_00>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_01" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_C_MC_palm_coacd_part_01>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_02" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_C_MC_palm_coacd_part_02>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_03" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_C_MC_palm_coacd_part_03>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_04" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_C_MC_palm_coacd_part_04>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_05" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_C_MC_palm_coacd_part_05>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_06" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_C_MC_palm_coacd_part_06>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_07" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_C_MC_palm_coacd_part_07>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_08" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_C_MC_palm_coacd_part_08>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_09" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_C_MC_palm_coacd_part_09>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_10" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_C_MC_palm_coacd_part_10>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_11" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_C_MC_palm_coacd_part_11>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_12" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_C_MC_palm_coacd_part_12>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_13" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_C_MC_palm_coacd_part_13>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_14" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_C_MC_palm_coacd_part_14>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_C_MC_visuals_mesh_0>
+                )
+                {
+                }
+
+                def Mesh "mesh_1" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_hand_C_MC_visuals_mesh_1>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_thumb_CMC_VL"
+        {
+            quatf xformOp:orient = (0.27059442, 0.653283, -0.27059922, -0.65328103)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.1963999996127482, -0.13845584358304305, 1.2436862840776948)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_CMC_VL_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_thumb_MC"
+        {
+            quatf xformOp:orient = (0.8535532, 0.35355482, 0.14644448, -0.35355338)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.1964000362237827, -0.13492029639556097, 1.240150763453551)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "right_thumb_MC_collision" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_MC_right_thumb_MC_collision>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_MC_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_thumb_MCP_VL"
+        {
+            quatf xformOp:orient = (0.732962, 0.56242394, 0.04994797, -0.379409)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.23811937780631973, -0.17776860403545974, 1.2119991607582123)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_MCP_VL_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_thumb_PP"
+        {
+            quatf xformOp:orient = (0.915976, -0.12059037, 0.30360165, -0.23296355)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.23811937780631973, -0.17776860403545974, 1.2119991607582123)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "right_thumb_PP_collision" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_PP_right_thumb_PP_collision>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_PP_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_thumb_DP"
+        {
+            quatf xformOp:orient = (0.732962, 0.56242394, 0.04994797, -0.379409)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.26569659185101363, -0.19726863871553796, 1.192499265553138)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "DP_HB1_TH" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_DP_DP_HB1_TH>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_DP_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_thumb_elastomer"
+        {
+            quatf xformOp:orient = (-0.29994687, -0.48296154, 0.8124246, 0.12940736)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.26569659185101363, -0.19726863871553796, 1.192499265553138)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "elastomer_HB1_TH" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_elastomer_elastomer_HB1_TH>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_elastomer_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_thumb_fingertip"
+        {
+            quatf xformOp:orient = (0.2500005, 0.8623708, -0.0794594, 0.43301564)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.2852205786944097, -0.21107424315360623, 1.17869395697859)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Xform "right_index_MCP_VL"
+        {
+            quatf xformOp:orient = (0.38268512, 0.92387885, -7.005522e-7, -0.0000017229029)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.27089999929084513, -0.1351324412628635, 1.234281761496416)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "MCP_VL" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_MCP_VL_MCP_VL>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_MCP_VL_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_index_PP"
+        {
+            quatf xformOp:orient = (0.92388093, 0.38268003, 7.229143e-7, -0.0000017136401)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.27089999929084513, -0.1351324412628635, 1.234281761496416)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "right_PP" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_PP_right_PP>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_PP_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_index_MP"
+        {
+            quatf xformOp:orient = (0.38268512, 0.92387885, -7.005522e-7, -0.0000017229029)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.31789999929051993, -0.1351325640790011, 1.2342816370721303)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "right_MP" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_MP_right_MP>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_MP_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_index_DP"
+        {
+            quatf xformOp:orient = (0.38268512, 0.92387885, -7.005522e-7, -0.0000017229029)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.349399999290302, -0.13513264639194436, 1.2342815536813856)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "DP_HB1_4F" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_DP_DP_HB1_4F>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_DP_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_index_elastomer"
+        {
+            quatf xformOp:orient = (0.27059704, -0.65327907, 0.6532849, 0.27059665)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.349399999290302, -0.13513264639194436, 1.2342815536813856)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "elastomer_HB1_4F" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_elastomer_elastomer_HB1_4F>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_elastomer_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_index_fingertip"
+        {
+            quatf xformOp:orient = (-0.27059394, 0.6532818, -0.27059737, 0.6532832)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.3754089992894117, -0.13513285028469618, 1.2342814848275996)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Xform "right_middle_MCP_VL"
+        {
+            quatf xformOp:orient = (0.38268512, 0.92387885, -7.005522e-7, -0.0000017229029)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.2738999997579676, -0.12007106747456993, 1.2479289229890698)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "MCP_VL" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_MCP_VL_MCP_VL>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_MCP_VL_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_middle_PP"
+        {
+            quatf xformOp:orient = (0.92388093, 0.38268003, 7.229143e-7, -0.0000017136401)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.2738999997579676, -0.12007106747456993, 1.2479289229890698)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "right_PP" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_PP_right_PP>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_PP_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_middle_MP"
+        {
+            quatf xformOp:orient = (0.38268512, 0.92387885, -7.005522e-7, -0.0000017229029)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.3208999997576424, -0.12007119029070751, 1.247928798564784)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "right_MP" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_MP_right_MP>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_MP_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_middle_DP"
+        {
+            quatf xformOp:orient = (0.38268512, 0.92387885, -7.005522e-7, -0.0000017229029)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.3523999997574245, -0.12007127260365077, 1.2479287151740392)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "DP_HB1_4F" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_DP_DP_HB1_4F>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_DP_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_middle_elastomer"
+        {
+            quatf xformOp:orient = (0.27059636, -0.65328074, 0.6532832, 0.27059737)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.3523999997574245, -0.12007127260365077, 1.2479287151740392)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "elastomer_HB1_4F" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_elastomer_elastomer_HB1_4F>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_elastomer_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_middle_fingertip"
+        {
+            quatf xformOp:orient = (-0.27059564, 0.65328246, -0.27059808, 0.65328145)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.3784092571834952, -0.1200713405686835, 1.247928646319076)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Xform "right_ring_MCP_VL"
+        {
+            quatf xformOp:orient = (0.38268512, 0.92387885, -7.005522e-7, -0.0000017229029)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.2679000002855981, -0.10677746072356656, 1.263343851658423)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "MCP_VL" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_MCP_VL_MCP_VL>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_MCP_VL_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_ring_PP"
+        {
+            quatf xformOp:orient = (0.92388093, 0.38268003, 7.229143e-7, -0.0000017136401)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.2679000002855981, -0.10677746072356656, 1.263343851658423)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "right_PP" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_PP_right_PP>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_PP_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_ring_MP"
+        {
+            quatf xformOp:orient = (0.38268512, 0.92387885, -7.005522e-7, -0.0000017229029)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.314900000285273, -0.10677758353970414, 1.2633437272341372)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "right_MP" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_MP_right_MP>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_MP_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_ring_DP"
+        {
+            quatf xformOp:orient = (0.38268512, 0.92387885, -7.005522e-7, -0.0000017229029)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.3464000002850551, -0.1067776658526474, 1.2633436438433925)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "DP_HB1_4F" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_DP_DP_HB1_4F>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_DP_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_ring_elastomer"
+        {
+            quatf xformOp:orient = (0.27059704, -0.65327907, 0.6532849, 0.27059665)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.3464000002850551, -0.1067776658526474, 1.2633436438433925)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "elastomer_HB1_4F" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_elastomer_elastomer_HB1_4F>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_elastomer_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_ring_fingertip"
+        {
+            quatf xformOp:orient = (-0.27059394, 0.6532818, -0.27059978, 0.65328217)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.37240925771041505, -0.10677786974741726, 1.263343574988925)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Xform "right_pinky_MC"
+        {
+            quatf xformOp:orient = (0.6532805, 0.27060047, 0.6532805, 0.27060047)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.26190000091149374, -0.10243582595932675, 1.2816296334323776)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "right_pinky_MC_collision" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_MC_right_pinky_MC_collision>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_MC_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_pinky_MCP_VL"
+        {
+            quatf xformOp:orient = (0.3826783, 0.92388165, -0.0000017005448, 6.9128373e-7)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.26190000082533255, -0.09313028210596946, 1.2791124020975089)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "MCP_VL" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_MCP_VL_MCP_VL>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_MCP_VL_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_pinky_PP"
+        {
+            quatf xformOp:orient = (0.92387813, 0.38268682, -0.0000016912768, -7.1365844e-7)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.26190000082533255, -0.09313028210596946, 1.2791124020975089)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "right_PP" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_PP_right_PP>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_PP_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_pinky_MP"
+        {
+            quatf xformOp:orient = (0.3826783, 0.92388165, -0.0000017005448, 6.9128373e-7)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.3089000008250158, -0.09313040492286974, 1.279112523303549)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "right_MP" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_MP_right_MP>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_MP_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_pinky_DP"
+        {
+            quatf xformOp:orient = (0.3826783, 0.92388165, -0.0000017005448, 6.9128373e-7)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.3404000008248035, -0.09313048723632418, 1.2791126045373844)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "DP_HB1_4F" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_DP_DP_HB1_4F>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_DP_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_pinky_elastomer"
+        {
+            quatf xformOp:orient = (0.27060357, -0.65327775, 0.65328217, 0.27059978)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.3404000008248035, -0.09313048723632418, 1.2791126045373844)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Mesh "elastomer_HB1_4F" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_elastomer_elastomer_HB1_4F>
+            )
+            {
+                uniform token purpose = "guide"
+            }
+
+            def Scope "visuals"
+            {
+                def Mesh "mesh_0" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_elastomer_visuals_mesh_0>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "right_pinky_fingertip"
+        {
+            quatf xformOp:orient = (-0.27059945, 0.65327805, -0.27060148, 0.6532829)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0.3664090008239178, -0.09313069112949805, 1.2791126716092365)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+    }
+}
+

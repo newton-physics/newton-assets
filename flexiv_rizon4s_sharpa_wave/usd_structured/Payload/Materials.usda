@@ -1,0 +1,740 @@
+#usda 1.0
+(
+    defaultPrim = "rizon4s_sharpa_wave"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "rizon4s_sharpa_wave"
+{
+    def Scope "Materials"
+    {
+        def Material "material_0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_0>
+        )
+        {
+        }
+
+        def Material "material_1" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_1>
+        )
+        {
+        }
+
+        def Material "material_2" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_2>
+        )
+        {
+        }
+
+        def Material "material_3" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_3>
+        )
+        {
+        }
+
+        def Material "material_4" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_4>
+        )
+        {
+        }
+
+        def Material "material_5" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_5>
+        )
+        {
+        }
+
+        def Material "material_6" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_6>
+        )
+        {
+        }
+
+        def Material "material_7" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_7>
+        )
+        {
+        }
+
+        def Material "material_8" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_8>
+        )
+        {
+        }
+
+        def Material "material_9" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_9>
+        )
+        {
+        }
+
+        def Material "material_10" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_10>
+        )
+        {
+        }
+
+        def Material "material_11" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_11>
+        )
+        {
+        }
+
+        def Material "material_12" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_12>
+        )
+        {
+        }
+
+        def Material "material_13" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_13>
+        )
+        {
+        }
+
+        def Material "material_14" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_14>
+        )
+        {
+        }
+
+        def Material "material_15" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_15>
+        )
+        {
+        }
+
+        def Material "material_16" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_16>
+        )
+        {
+        }
+
+        def Material "material_17" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_17>
+        )
+        {
+        }
+
+        def Material "material_18" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_18>
+        )
+        {
+        }
+
+        def Material "material_19" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_19>
+        )
+        {
+        }
+
+        def Material "material_20" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_20>
+        )
+        {
+        }
+
+        def Material "material_21" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_21>
+        )
+        {
+        }
+
+        def Material "material_22" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_22>
+        )
+        {
+        }
+
+        def Material "material_23" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_23>
+        )
+        {
+        }
+
+        def Material "material_24" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_24>
+        )
+        {
+        }
+
+        def Material "material_25" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_25>
+        )
+        {
+        }
+
+        def Material "material_26" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_26>
+        )
+        {
+        }
+
+        def Material "material_27" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_27>
+        )
+        {
+        }
+
+        def Material "material_28" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_28>
+        )
+        {
+        }
+
+        def Material "material_29" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_29>
+        )
+        {
+        }
+
+        def Material "material_30" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_30>
+        )
+        {
+        }
+    }
+
+    over "Geometry"
+    {
+        over "base_link"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_0>
+                }
+            }
+        }
+
+        over "link1"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_0>
+                }
+
+                over "mesh_1" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_1>
+                }
+            }
+        }
+
+        over "link2"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_0>
+                }
+
+                over "mesh_1" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_1>
+                }
+            }
+        }
+
+        over "link3"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_0>
+                }
+
+                over "mesh_1" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_1>
+                }
+            }
+        }
+
+        over "link4"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_0>
+                }
+
+                over "mesh_1" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_1>
+                }
+            }
+        }
+
+        over "link5"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_0>
+                }
+
+                over "mesh_1" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_1>
+                }
+            }
+        }
+
+        over "link6"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_0>
+                }
+
+                over "mesh_1" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_1>
+                }
+            }
+        }
+
+        over "link7"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_0>
+                }
+
+                over "mesh_1" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_1>
+                }
+            }
+        }
+
+        over "adapter_link"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_2>
+                }
+            }
+        }
+
+        over "right_hand_C_MC"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_3>
+                }
+
+                over "mesh_1" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_2>
+                }
+            }
+        }
+
+        over "right_thumb_CMC_VL"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_25>
+                }
+            }
+        }
+
+        over "right_thumb_MC"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_26>
+                }
+            }
+        }
+
+        over "right_thumb_MCP_VL"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_27>
+                }
+            }
+        }
+
+        over "right_thumb_PP"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_28>
+                }
+            }
+        }
+
+        over "right_thumb_DP"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_29>
+                }
+            }
+        }
+
+        over "right_thumb_elastomer"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_30>
+                }
+            }
+        }
+
+        over "right_index_MCP_VL"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_4>
+                }
+            }
+        }
+
+        over "right_index_PP"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_5>
+                }
+            }
+        }
+
+        over "right_index_MP"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_6>
+                }
+            }
+        }
+
+        over "right_index_DP"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_7>
+                }
+            }
+        }
+
+        over "right_index_elastomer"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_8>
+                }
+            }
+        }
+
+        over "right_middle_MCP_VL"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_9>
+                }
+            }
+        }
+
+        over "right_middle_PP"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_10>
+                }
+            }
+        }
+
+        over "right_middle_MP"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_11>
+                }
+            }
+        }
+
+        over "right_middle_DP"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_12>
+                }
+            }
+        }
+
+        over "right_middle_elastomer"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_13>
+                }
+            }
+        }
+
+        over "right_ring_MCP_VL"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_20>
+                }
+            }
+        }
+
+        over "right_ring_PP"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_21>
+                }
+            }
+        }
+
+        over "right_ring_MP"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_22>
+                }
+            }
+        }
+
+        over "right_ring_DP"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_23>
+                }
+            }
+        }
+
+        over "right_ring_elastomer"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_24>
+                }
+            }
+        }
+
+        over "right_pinky_MC"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_14>
+                }
+            }
+        }
+
+        over "right_pinky_MCP_VL"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_15>
+                }
+            }
+        }
+
+        over "right_pinky_PP"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_16>
+                }
+            }
+        }
+
+        over "right_pinky_MP"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_17>
+                }
+            }
+        }
+
+        over "right_pinky_DP"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_18>
+                }
+            }
+        }
+
+        over "right_pinky_elastomer"
+        {
+            over "visuals"
+            {
+                over "mesh_0" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rizon4s_sharpa_wave/Materials/material_19>
+                }
+            }
+        }
+    }
+}
+

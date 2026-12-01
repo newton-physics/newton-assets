@@ -1,0 +1,20 @@
+#usda 1.0
+(
+    defaultPrim = "rizon4s_sharpa_wave"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "rizon4s_sharpa_wave" (
+    prepend apiSchemas = ["GeomModelAPI"]
+    assetInfo = {
+        string name = "rizon4s_sharpa_wave"
+    }
+    kind = "component"
+    prepend payload = @./Payload/Contents.usda@
+)
+{
+    float3[] extentsHint = [(-0.11199839, -0.22067316, -0.014395992), (0.3788282, 0.10950011, 1.306), (3.4028235e38, 3.4028235e38, 3.4028235e38), (-3.4028235e38, -3.4028235e38, -3.4028235e38), (3.4028235e38, 3.4028235e38, 3.4028235e38), (-3.4028235e38, -3.4028235e38, -3.4028235e38), (-0.10655835, -0.22216468, -0.002399687), (0.37998882, 0.082440466, 1.3231711)]
+}
+
