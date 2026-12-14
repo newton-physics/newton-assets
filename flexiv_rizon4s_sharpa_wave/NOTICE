@@ -9,13 +9,21 @@ Hand (usd_structured)
 Copyright 2025 Sharpa Group
 Links, joints, limits, mass properties and collision meshes of wave_01/right_sharpa_wave from
 https://github.com/sharpa-robotics/sharpa-urdf-usd-xml, licensed under the Apache License 2.0.
-The palm collider was decomposed into convex parts.
+The palm collider was decomposed into convex parts. The collision meshes of the distal links
+and the fingertip skins were replaced.
 
 Fingertip pads (pads/thumb_mesh.npz, pads/4f_mesh.npz, pads/thumb.newton_sdf.npz,
 pads/4f.newton_sdf.npz)
 Copyright Sharpa Group
 Derived from Sharpa's Wave 1.0 fingertip elastomer CAD. The simplified meshes and the
 signed distance fields are modifications of it.
+Released under the Apache License 2.0 with Sharpa's permission.
+
+Distal colliders (distals/thumb_parts.npz, distals/4f_parts.npz, the distal_coacd parts of
+usd_structured)
+Copyright Sharpa Group
+Derived from the rigid core of Sharpa's Wave 1.0 fingertip CAD. The convex decomposition is a
+modification of it.
 Released under the Apache License 2.0 with Sharpa's permission.
 
 Taxel layouts (pads/taxel_layouts.npz)

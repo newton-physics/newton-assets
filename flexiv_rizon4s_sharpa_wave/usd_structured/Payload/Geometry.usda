@@ -511,11 +511,63 @@ def Xform "rizon4s_sharpa_wave"
             double3 xformOp:translate = (0.26569659185101363, -0.19726863871553796, 1.192499265553138)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
 
-            def Mesh "DP_HB1_TH" (
-                prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_DP_DP_HB1_TH>
-            )
+            def Scope "distal_coacd"
             {
-                uniform token purpose = "guide"
+                def Mesh "part_00" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_DP_distal_coacd_part_00>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_01" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_DP_distal_coacd_part_01>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_02" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_DP_distal_coacd_part_02>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_03" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_DP_distal_coacd_part_03>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_04" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_DP_distal_coacd_part_04>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_05" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_DP_distal_coacd_part_05>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_06" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_DP_distal_coacd_part_06>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_07" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_DP_distal_coacd_part_07>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
             }
 
             def Scope "visuals"
@@ -534,13 +586,6 @@ def Xform "rizon4s_sharpa_wave"
             float3 xformOp:scale = (1, 1, 1)
             double3 xformOp:translate = (0.26569659185101363, -0.19726863871553796, 1.192499265553138)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
-
-            def Mesh "elastomer_HB1_TH" (
-                prepend references = @./GeometryLibrary.usdc@</Geometry/right_thumb_elastomer_elastomer_HB1_TH>
-            )
-            {
-                uniform token purpose = "guide"
-            }
 
             def Scope "visuals"
             {
@@ -639,11 +684,63 @@ def Xform "rizon4s_sharpa_wave"
             double3 xformOp:translate = (0.349399999290302, -0.13513264639194436, 1.2342815536813856)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
 
-            def Mesh "DP_HB1_4F" (
-                prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_DP_DP_HB1_4F>
-            )
+            def Scope "distal_coacd"
             {
-                uniform token purpose = "guide"
+                def Mesh "part_00" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_DP_distal_coacd_part_00>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_01" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_DP_distal_coacd_part_01>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_02" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_DP_distal_coacd_part_02>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_03" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_DP_distal_coacd_part_03>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_04" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_DP_distal_coacd_part_04>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_05" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_DP_distal_coacd_part_05>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_06" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_DP_distal_coacd_part_06>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_07" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_DP_distal_coacd_part_07>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
             }
 
             def Scope "visuals"
@@ -662,13 +759,6 @@ def Xform "rizon4s_sharpa_wave"
             float3 xformOp:scale = (1, 1, 1)
             double3 xformOp:translate = (0.349399999290302, -0.13513264639194436, 1.2342815536813856)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
-
-            def Mesh "elastomer_HB1_4F" (
-                prepend references = @./GeometryLibrary.usdc@</Geometry/right_index_elastomer_elastomer_HB1_4F>
-            )
-            {
-                uniform token purpose = "guide"
-            }
 
             def Scope "visuals"
             {
@@ -767,11 +857,63 @@ def Xform "rizon4s_sharpa_wave"
             double3 xformOp:translate = (0.3523999997574245, -0.12007127260365077, 1.2479287151740392)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
 
-            def Mesh "DP_HB1_4F" (
-                prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_DP_DP_HB1_4F>
-            )
+            def Scope "distal_coacd"
             {
-                uniform token purpose = "guide"
+                def Mesh "part_00" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_DP_distal_coacd_part_00>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_01" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_DP_distal_coacd_part_01>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_02" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_DP_distal_coacd_part_02>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_03" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_DP_distal_coacd_part_03>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_04" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_DP_distal_coacd_part_04>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_05" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_DP_distal_coacd_part_05>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_06" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_DP_distal_coacd_part_06>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_07" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_DP_distal_coacd_part_07>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
             }
 
             def Scope "visuals"
@@ -790,13 +932,6 @@ def Xform "rizon4s_sharpa_wave"
             float3 xformOp:scale = (1, 1, 1)
             double3 xformOp:translate = (0.3523999997574245, -0.12007127260365077, 1.2479287151740392)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
-
-            def Mesh "elastomer_HB1_4F" (
-                prepend references = @./GeometryLibrary.usdc@</Geometry/right_middle_elastomer_elastomer_HB1_4F>
-            )
-            {
-                uniform token purpose = "guide"
-            }
 
             def Scope "visuals"
             {
@@ -895,11 +1030,63 @@ def Xform "rizon4s_sharpa_wave"
             double3 xformOp:translate = (0.3464000002850551, -0.1067776658526474, 1.2633436438433925)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
 
-            def Mesh "DP_HB1_4F" (
-                prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_DP_DP_HB1_4F>
-            )
+            def Scope "distal_coacd"
             {
-                uniform token purpose = "guide"
+                def Mesh "part_00" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_DP_distal_coacd_part_00>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_01" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_DP_distal_coacd_part_01>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_02" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_DP_distal_coacd_part_02>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_03" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_DP_distal_coacd_part_03>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_04" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_DP_distal_coacd_part_04>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_05" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_DP_distal_coacd_part_05>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_06" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_DP_distal_coacd_part_06>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_07" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_DP_distal_coacd_part_07>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
             }
 
             def Scope "visuals"
@@ -918,13 +1105,6 @@ def Xform "rizon4s_sharpa_wave"
             float3 xformOp:scale = (1, 1, 1)
             double3 xformOp:translate = (0.3464000002850551, -0.1067776658526474, 1.2633436438433925)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
-
-            def Mesh "elastomer_HB1_4F" (
-                prepend references = @./GeometryLibrary.usdc@</Geometry/right_ring_elastomer_elastomer_HB1_4F>
-            )
-            {
-                uniform token purpose = "guide"
-            }
 
             def Scope "visuals"
             {
@@ -1047,11 +1227,63 @@ def Xform "rizon4s_sharpa_wave"
             double3 xformOp:translate = (0.3404000008248035, -0.09313048723632418, 1.2791126045373844)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
 
-            def Mesh "DP_HB1_4F" (
-                prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_DP_DP_HB1_4F>
-            )
+            def Scope "distal_coacd"
             {
-                uniform token purpose = "guide"
+                def Mesh "part_00" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_DP_distal_coacd_part_00>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_01" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_DP_distal_coacd_part_01>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_02" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_DP_distal_coacd_part_02>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_03" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_DP_distal_coacd_part_03>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_04" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_DP_distal_coacd_part_04>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_05" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_DP_distal_coacd_part_05>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_06" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_DP_distal_coacd_part_06>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
+
+                def Mesh "part_07" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_DP_distal_coacd_part_07>
+                )
+                {
+                    uniform token purpose = "guide"
+                }
             }
 
             def Scope "visuals"
@@ -1070,13 +1302,6 @@ def Xform "rizon4s_sharpa_wave"
             float3 xformOp:scale = (1, 1, 1)
             double3 xformOp:translate = (0.3404000008248035, -0.09313048723632418, 1.2791126045373844)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
-
-            def Mesh "elastomer_HB1_4F" (
-                prepend references = @./GeometryLibrary.usdc@</Geometry/right_pinky_elastomer_elastomer_HB1_4F>
-            )
-            {
-                uniform token purpose = "guide"
-            }
 
             def Scope "visuals"
             {

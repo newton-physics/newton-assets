@@ -8,13 +8,17 @@ Larger structural changes (e.g. adding new bodies or colliders) would require ed
 
 ## Layers
 
-The layers were split from one USD stage of the robot, without changing its bodies, joints, mass properties or meshes:
+The layers were split from one USD stage of the robot, without changing its bodies, joints or mass properties:
 
 - `Payload/Physics.usda`: rigid bodies, mass properties, collision schemas and the joints.
 - `Payload/Geometry.usda`: the body transforms and the mesh prims, which reference `Payload/GeometryLibrary.usdc`.
 - `Payload/Materials.usda`: the materials, which reference `Payload/MaterialsLibrary.usdc`, and their bindings.
 
 The body hierarchy is flat: every body is a child of `Geometry`, and the joints are under `Physics`.
+
+## Fingertips
+
+Each finger's distal link (`right_<digit>_DP`) collides through eight convex parts under `distal_coacd`, the rigid core under the fingertip skin (see `../distals`). The `right_<digit>_elastomer` bodies carry the skin's visual mesh but no collider; attach the pads of `../pads` to them, in their body frame, for fingertip contact.
 
 ## Joints
 
@@ -38,4 +42,4 @@ The 29 revolute joints carry their limits, an effort limit (`drive:angular:physi
 
 ## Self-Collision
 
-With self-collision enabled, the 15 convex parts of the palm produce many broad-phase pairs. `SolverMuJoCo` needs a contact buffer (`nconmax`) larger than 724; its default is large enough.
+With self-collision enabled, the 15 convex parts of the palm and the 8 parts of each distal link produce many broad-phase pairs. At the default pose `SolverMuJoCo` reports 2,200 contacts, so its contact buffer (`nconmax`) must be larger; its default is large enough.
